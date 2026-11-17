@@ -1,0 +1,18 @@
+.bgColor{
+    background-color: #76608A;
+}
+.btnSearch{
+    background-color: white;
+}
+.btnSearch:hover{
+    background-color: white;
+}
+.btnSearch:focus{
+    background-color: white !important;
+}
+.postBtn:hover {
+    background-color: #76608A;
+}
+.postBtn:focus {
+    background-color: #76608A !important;
+}
